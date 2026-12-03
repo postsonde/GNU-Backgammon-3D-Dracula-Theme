@@ -1,10 +1,8 @@
 # 🧛 Dracula 3D for GNU Backgammon
-
-A dark, modern, and vibrant **3D board theme** for **GNU Backgammon (gnubg)** inspired by the famous [Dracula Theme](https://draculatheme.com). Give your 3D backgammon matches a sleek, eye-catching, and dark-mode friendly look!
+> **⚡ RAW INTERFACE // postsonde·**<br>
+> A dark, modern, and vibrant **3D board theme** for **GNU Backgammon (gnubg)** inspired by the famous [Dracula Theme](https://draculatheme.com). Give your 3D backgammon matches a sleek, eye-catching, and dark-mode friendly look!
 
 ![Dracula 3D Preview](screenshot.png)
-
----
 
 ## ✨ Features
 
