@@ -37,4 +37,4 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ---
 
-<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Simulated Gemini/Web Hybrid</code></p>
+<p align="center"><code>Status: Active | postsonde.github.io | License: GNU GPLv3 | Protocol: Simulated Gemini/Web Hybrid</code></p>
